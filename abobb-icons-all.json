@@ -1,0 +1,210 @@
+{
+  "name": "阿啵bb的图标库",
+  "description": "Custom icons for Loon. Updated: 2026-10-04.",
+  "icons": [
+    {
+      "name": "AI",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/AI-v2.png"
+    },
+    {
+      "name": "Airplane",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/Airplane.png"
+    },
+    {
+      "name": "AirplaneLanding",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/AirplaneLanding.png"
+    },
+    {
+      "name": "AirplaneMode",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/AirplaneMode.png"
+    },
+    {
+      "name": "AirplaneTakeOff",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/AirplaneTakeOff.png"
+    },
+    {
+      "name": "Airport",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/Airport.png"
+    },
+    {
+      "name": "Apple",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/Apple.png"
+    },
+    {
+      "name": "Available",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/Available.png"
+    },
+    {
+      "name": "Bard",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/Bard.png"
+    },
+    {
+      "name": "Bilibili",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/Bilibili.png"
+    },
+    {
+      "name": "EpicGames",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/EpicGames.png"
+    },
+    {
+      "name": "EthernetOn",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/EthernetOn.png"
+    },
+    {
+      "name": "GitHub",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/GitHub.png"
+    },
+    {
+      "name": "Steam",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/Steam.png"
+    },
+    {
+      "name": "SubA",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/SubA-v2.png"
+    },
+    {
+      "name": "CloudLighting",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/CloudLighting.png"
+    },
+    {
+      "name": "Disney",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/Disney.png"
+    },
+    {
+      "name": "Emby",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/Emby.png"
+    },
+    {
+      "name": "Final",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/Final.png"
+    },
+    {
+      "name": "Finance",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/Finance.png"
+    },
+    {
+      "name": "FlashBang",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/FlashBang.png"
+    },
+    {
+      "name": "Gemini",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/Gemini.png"
+    },
+    {
+      "name": "Globe",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/Globe.png"
+    },
+    {
+      "name": "Google",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/Google.png"
+    },
+    {
+      "name": "GrainsOfRice",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/GrainsOfRice.png"
+    },
+    {
+      "name": "HBO",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/HBO.png"
+    },
+    {
+      "name": "HomeGateway",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/HomeGateway.png"
+    },
+    {
+      "name": "HomeNAS",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/HomeNAS.png"
+    },
+    {
+      "name": "Instagram",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/Instagram.png"
+    },
+    {
+      "name": "SubB",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/SubB.png"
+    },
+    {
+      "name": "LightSnow",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/LightSnow.png"
+    },
+    {
+      "name": "LinkedIn",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/LinkedIn.png"
+    },
+    {
+      "name": "MagicRing",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/MagicRing.png"
+    },
+    {
+      "name": "Microsoft",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/Microsoft.png"
+    },
+    {
+      "name": "Netflix",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/Netflix.png"
+    },
+    {
+      "name": "NiceDuck",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/NiceDuck-v2.png"
+    },
+    {
+      "name": "OpenAI",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/OpenAI.png"
+    },
+    {
+      "name": "Proxy",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/Proxy.png"
+    },
+    {
+      "name": "Radio",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/Radio.png"
+    },
+    {
+      "name": "Rain",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/Rain.png"
+    },
+    {
+      "name": "RiceBowl",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/RiceBowl.png"
+    },
+    {
+      "name": "Sleet",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/Sleet.png"
+    },
+    {
+      "name": "Snow",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/Snow.png"
+    },
+    {
+      "name": "Snowflake",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/Snowflake.png"
+    },
+    {
+      "name": "SnowStorm",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/SnowStorm.png"
+    },
+    {
+      "name": "Speedtest",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/Speedtest.png"
+    },
+    {
+      "name": "Spotify",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/Spotify.png"
+    },
+    {
+      "name": "Telegram",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/Telegram.png"
+    },
+    {
+      "name": "TikTok",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/TikTok.png"
+    },
+    {
+      "name": "TwitterX",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/TwitterX.png"
+    },
+    {
+      "name": "YouTube",
+      "url": "https://raw.githubusercontent.com/abobb414/loon-config/main/IconSet/Color/YouTube.png"
+    }
+  ]
+}
